@@ -1,0 +1,87 @@
+/* Question no 1 */
+
+
+
+.now{
+    display: flex;
+    
+    justify-content: center;
+    margin: 0 auto;
+}
+
+
+
+
+/* Question no 3 */
+
+
+table {
+    width: 70%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    font-family: Arial;
+}
+
+th,
+td {
+    border: 1px solid #333;
+    padding: 10px 15px;
+    text-align: center;
+}
+
+th {
+    background: #444;
+    color: white;
+}
+
+button {
+    padding: 5px 10px;
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: darkred;
+}
+
+
+/* Question no 5 */
+
+
+
+
+
+
+
+body {
+    font-family: Arial;
+    text-align: center;
+    margin-top: 50px;
+}
+
+#counter {
+    font-size: 50px;
+    margin: 20px 0;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+    margin: 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+}
+
+#increase {
+    background: green;
+    color: white;
+}
+
+#decrease {
+    background: red;
+    color: white;
+}
